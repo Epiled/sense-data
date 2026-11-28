@@ -1,0 +1,30 @@
+{
+  "name": "sense-data",
+  "description": "Expense management application developed as a technical challenge for SenseData",
+  "scripts": {
+    "dev": "browser-sync start --server --files \"*.html, css/*.css, js/*.js\"",
+    "serve": "json-server data/users.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Epiled/sense-data.git"
+  },
+  "keywords": [
+    "sense-data",
+    "expense-management",
+    "javascript",
+    "html",
+    "css",
+    "json-server"
+  ],
+  "author": "Felipe De Andrade",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Epiled/sense-data/issues"
+  },
+  "homepage": "https://github.com/Epiled/sense-data#readme",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "json-server": "^1.0.0-beta.15"
+  }
+}

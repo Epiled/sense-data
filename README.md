@@ -1,85 +1,130 @@
-<h1 align="center" id="sobre">📊 📈 Teste SenseData 📉 📊</h1>
+![Social Preview](./design/github/social-preview/social-preview.png)
 
-<p>
-  Teste para a vaga de estágio em Desenvolvedor Mobile na empresa SenseData.
-</p>
+<h1 align="center"> 📊 📈 SenseData 📉 📊 </h1>
 
-<p>
-  Como podem ver no checklist não conclui todos os requisitos, só consegui trabalhar nesse teste na sexta-feira e sábado, mas espero que gostem e aguardo um feedback 👍
-</p>
+![Vercel Deploy](https://img.shields.io/badge/Deploy-Vercel-black?style=for-the-badge&logo=vercel)
+![GitHub release](https://img.shields.io/github/v/release/Epiled/sense-data?style=for-the-badge)
+![GitHub license](https://img.shields.io/github/license/Epiled/sense-data?style=for-the-badge)
 
-<p>
-  Qualquer dúvida estou a disposição
-</p>
+![GitHub last commit](https://img.shields.io/github/last-commit/Epiled/sense-data?style=for-the-badge)
+![Code Size](https://img.shields.io/github/languages/code-size/Epiled/sense-data?style=for-the-badge)
 
-- [x] Sistema de login: Usuário deve inserir e-mail e senha
-- [x] Feedback em caso de dados inválidos: Acessar a aplicação em caso de sucesso ou receber feedback de erro
-- [x] Usuários fixos para fins de desenvovlimento: Usuários válidos podem estar engessados no código, sem problemas, o importante aqui é o desenvolvimento da tela.
-- [X] Apresentar listagem de todos os gastos cadastrados para o usuário logado
-- [X] Registro de gastos deve possuir ao menos os seguintes campos: Valor, Data, Descrição, Categoria
-- [ ] Deve ser possível filtrar e ordenar os registros de gastos por categorias e/ou valor
-- [X] Deve ser possível criar, editar e excluir registros de gastos do usuário logado
-- [ ] Deve apresentar ao usuário um resumo dos gastos cadastrados
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node\.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-![Badge](https://img.shields.io/github/last-commit/Epiled/Teste_Sense_Data?style=for-the-badge)
-![Badge](https://img.shields.io/github/languages/code-size/Epiled/Teste_Sense_Data?style=for-the-badge)
-![Badge](https://img.shields.io/github/languages/count/Epiled/Teste_Sense_Data?style=for-the-badge)
-![Bagde](https://img.shields.io/badge/repo%20status-Beta-cyan?style=for-the-badge)
+## 📑 Table of Contents
 
-![Badge](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Badge](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Badge](https://img.shields.io/badge/-JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Badge](https://img.shields.io/badge/-JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+- [📑 Table of Contents](#-table-of-contents)
+- [📖 Overview](#-overview)
+- [🛠️ Technologies](#-technologies)
+- [⚡ Performance & PWA](#-performance--pwa)
+- [🚀 Demo](#-demo)
+- [📦 Install and Use](#-install-and-use)
+- [📂 File Structure](#-file-structure)
+- [🎨 Reference & Inspiration](#-reference--inspiration)
+- [👨‍💻 Author and Contact](#%E2%80%8D-author-and-contact)
 
-<h2> 📑 Tabela de Conteúdos </h2>
+## 📖 Overview
 
-<!--ts-->
-   * [Sobre](#sobre)
-   * [Instalação](#instalacao)
-   * [Como usar](#como-usar)
-      * [Arquivos Locais](#arquivos_locais)
-   * [Tecnologias](#tecnologias)
-   * [Autor](#autor)
-<!--te-->
+**Sense Data** is a web application designed for personal expense management and financial tracking. The core objective of this project is to provide a seamless user experience for logging, organizing, and analyzing daily expenses through a clean and intuitive interface. 
 
-<h2 id="instalacao"> ⚙ Instalação </h2>
+The application architecture relies on modular components, utilizing BEM methodology for styling and a structured API integration for data handling.
+
+* **Authentication System:** A functional email and password login mechanism featuring real-time validation, dynamic error feedback, and pre-configured hardcoded users for development and testing environments.
+* **Comprehensive Expense Management:** Full CRUD (Create, Read, Update, Delete) capabilities allowing the logged-in user to easily manage their financial records.
+* **Detailed Logging:** Each transaction captures essential data points, including Value, Date, Description, and Category.
+* **Advanced Data Organization:** Built-in sorting and filtering mechanisms enabling users to efficiently find specific expenses based on categories or monetary values.
+
+## 🛠 Technologies
+
+The following technologies were used to build this project:
+
+- [HTML5](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- [Node.js](https://nodejs.org/en)
+
+## ⚡ Performance & PWA
+
+Coming Soon!
+
+<!-- ![Lighthouse Performance](./design/github/lighthouse-report/lighthouse-report-light.png) -->
+
+## 🚀 Demo
+
+Access the live application below to interact with the interface and run your own performance tests.
+
+SenseData: [https://epiled.github.io/sense-data/](https://epiled.github.io/sense-data/)
+
+### Desktop
+
+Coming Soon!
+
+### Mobile
+
+Coming Soon!
+
+## 📦 Install and Use
+
+**Prerequisites:** Node.js (v22.x) or higher installed.
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Epiled/sense-data.git
+cd sense-data
+```
+
+2. Install the dependencies:
+```bash
+npm install
+```
+
+3. Run the development server:
+```bash
+npm run serve
+```
+
+4. Run the development environment (Build + Watch + Server):
+```bash
+npm run dev
+```
+
+## 📂 File Structure
+
+Below is the project architecture. All development should be done inside the src/ folder.
 
 ```
-1. git clone https://github.com/Epiled/Teste_Sense_Data.git
-2. cd Teste_Sense_Data
-3. cd src/app/data
-4. json-server --watch users.json
+sense-data/
+├── data/                    # Static JSON datasets, mock responses, or local data
+├── design/                  # Wireframes, videos and assets for documentation
+├── pages/                   # Additional HTML views, templates, or secondary routes
+├── src/                     # Main source code (Development)
+│   ├── api/                 # Fetch handlers, external requests, and data integration logic
+│   ├── assets/              # Original images and icons
+│   ├── css/                 # Styles following architecture BEM
+│   └── js/                  # UI logic and PWA registration
+├── index.html               # Base semantic structure and main markup
+└── package.json             # Project dependencies and npm scripts
 ```
 
-<h2 id="como-usar"> 👩‍🏫 Como usar </h2>
+## 🎨 Reference & Inspiration
 
-<h3 id="arquivos_locais">Arquivos Locais</h3>
-<p>Será necessário ter instalado na maquina o json-server para testar a aplicação</p>
-<p>Nesse ponto o projeto já pode ser executado no navegador através do arquivo "index.html"</p>
-<p>Utilizar o live server para abrir o index.html ou outro servidor</p>
+The project's design and wireframes are available for viewing on Figma.
 
-<h2 id="tecnologias"> 🛠 Tecnologias </h2>
+Figma / Wireframe: [SenseData](https://www.figma.com/design/3IvwbAbsePQ8ZtQvVgx0uk/Sense-Data?node-id=0-1&t=eJqoEReMoBEZCfWI-1)
 
-As seguintes tecnologias foram usadas na construção deste projeto:
-
-<ul>
-  <li><a href="https://www.w3schools.com/html/default.asp" target="_blank">HTML5</a></li>
-  <li><a href="https://www.w3schools.com/css/default.asp" target="_blank">CSS3</a></li>
-  <li><a href="https://www.w3schools.com/js/default.asp" target="_blank">JavaScript</a></li>
-  <li><a href="https://www.npmjs.com/package/json-server?activeTab=readme" target="_blank">JSON Server</a></li>
-</ul>
-
-<h2 id="autor"> 👨‍💻 Autor </h2>
+## 👨‍💻 Author and Contact
 
 <a href="https://github.com/Epiled">
+  <img src="https://user-images.githubusercontent.com/55258483/178338085-2cea8bf2-6d0c-409a-9d0e-23359b7d303e.png" alt="Felindo">
+  <br />
+  <sub><b>Felipe De Andrade</b></sub>
+</a>
 
-![Felindo](https://user-images.githubusercontent.com/55258483/178338085-2cea8bf2-6d0c-409a-9d0e-23359b7d303e.png)
- <br />
- <sub><b>Felipe De Andrade</b></sub></a>
+Made with ❤️ by Felipe De Andrade 👋🏽 Get in touch!
 
-Feito com ❤️ por Felipe De Andrade 👋🏽 Entre em contato!
-
-[![Linkedin Badge](https://img.shields.io/badge/-Felipe-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/fademendonca/)](https://www.linkedin.com/in/fademendonca/)
-[![Gmail Badge](https://img.shields.io/badge/-felipe.deam98@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:felipe.deam98@gmail.com)](mailto:felipe.deam98@gmail.com)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/felipe.deam/)](https://www.instagram.com/felipe.deam/)
-[![Codepen Badge](https://img.shields.io/badge/-Codepen-000000?style=flat-square&logo=Codepen&logoColor=white&link=https://codepen.io/epiled)](https://codepen.io/epiled)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fademendonca/)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/epiled)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipe.deam98@gmail.com)

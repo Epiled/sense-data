@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../src/css/global/reset.css" />
+    <link rel="stylesheet" href="../src/css/global/variables.css" />
+
+    <link rel="stylesheet" href="../src/css/components/container.css" />
+    <link rel="stylesheet" href="../src/css/components/dashboard.css" />
+    <link rel="stylesheet" href="../src/css/components/header.css" />
+    <link rel="stylesheet" href="../src/css/components/filter.css" />
+    <link rel="stylesheet" href="../src/css/components/card.css" />
+    <link rel="stylesheet" href="../src/css/components/table.css" />
+  </head>
+
+  <body class="container dashboard">
+    <header class="header">
+      <div class="header__top">
+        <span class="header__user">Felipe</span>
+        <div class="header__functions">
+          <div class="header__search">
+            <input
+              class="header__input"
+              type="search"
+              placeholder="Busqe por Categoria"
+            />
+            <button class="header__button">Buscar</button>
+          </div>
+          <a
+            class="header__button header__button--add"
+            href="adicionarConta.html"
+            >Adicionar Conta</a
+          >
+        </div>
+      </div>
+
+      <div class="filter">
+        <header class="filter__header">
+          <h2 class="filter__text">filters:</h2>
+        </header>
+        <div class="filter__types">
+          <div class="filter__type">
+            <fieldset class="filter__set">
+              <label class="filter__category" for="ipt-categories">
+                Categorias:
+              </label>
+              <select
+                class="filter__categories"
+                data-filter-categories
+                name="ipt-categories"
+                id="ipt-categories"
+              >
+                <option value="Todos" selected>Todos</option>
+                <option value="Saúde">Saúde</option>
+                <option value="Lazer">Lazer</option>
+                <option value="Transporte">Transporte</option>
+              </select>
+            </fieldset>
+          </div>
+
+          <div class="filter__type">
+            <fieldset class="filter__set">
+              <label class="filter__category" for="categorias"> Valor: </label>
+              <label class="filter__label" for="ipt-min">
+                Min:
+                <input
+                  class="filter__input"
+                  id="ipt-min"
+                  data-filter-min
+                  type="text"
+                />
+              </label>
+              <label class="filter__label" for="ipt-max">
+                Max:
+                <input
+                  class="filter__input"
+                  id="ipt-max"
+                  data-filter-max
+                  type="text"
+                />
+              </label>
+            </fieldset>
+            <button class="filter__button" data-btn-filter-amount>
+              Filtar
+            </button>
+          </div>
+
+          <div class="filter__type">
+            <fieldset class="filter__set">
+              <label class="filter__category"> Ordenação: </label>
+
+              <fieldset class="filter__set">
+                <label class="filter__label" for="ipt-type"> Tipo: </label>
+                <select
+                  class="filter__categories"
+                  data-filter-type
+                  name="ipt-type"
+                  id="ipt-type"
+                >
+                  <option value="" disabled selected></option>
+                  <option value="Categoria">Categoria</option>
+                  <option value="Valores">Valores</option>
+                </select>
+              </fieldset>
+
+              <fieldset class="filter__set">
+                <label class="filter__label" for="ordem"> Ordem: </label>
+                <select
+                  class="filter__categories"
+                  data-filter-order
+                  name="order"
+                  id="order"
+                >
+                  <option value="" disabled selected></option>
+                  <option value="Crescente">Crescente</option>
+                  <option value="Decrescente">Decrescente</option>
+                </select>
+              </fieldset>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+
+      <!-- <article class="tabela" data-expenses-table>
+        <header  class="tabela__header">
+          <h2 class="table__text">Resumo da conta:</h2>
+        </header>
+        <table class="table__text" >
+          <tr>
+              <th>Categorias</th>
+              <td>Contagem de Itens</td>
+              <td>Valor Total</td>
+          </tr>
+          <tr>
+              <th>Saúde</th>
+              <td>5</td>
+              <td>6</td>
+          </tr>
+          <tr>
+              <th>Lazer</th>
+              <td>8</td>
+              <td>9</td>
+          </tr>
+          <tr>
+              <th>Transporte</th>
+              <td>11</td>
+              <td>12</td>
+          </tr>
+          <tr>
+            <th>Todos</th>
+            <td>11</td>
+            <td>12</td>
+        </tr>
+      </table>
+      </article> -->
+    </header>
+    <main data-cards-list class="dashboard__main"></main>
+    <script src="../src/js/showCards.js" type="module"></script>
+    <!-- <script src="../src/js/resumeAccount.js" type="module"></script> -->
+
+    <script src="../src/js/filter.js"></script>
+  </body>
+</html>
