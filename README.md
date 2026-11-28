@@ -44,7 +44,7 @@ The following technologies were used to build this project:
 - [HTML5](https://developer.mozilla.org/en-US/docs/Web/HTML)
 - [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-- [Node.js](https://nodejs.org/pt-br)
+- [Node.js](https://nodejs.org/en)
 
 ## ⚡ Performance & PWA
 
